@@ -17,7 +17,7 @@ Computer Science student passionate about Backend Development, Java, Spring Boot
 Java | Python | C++ | C | PHP | JavaScript
 
 ### Frameworks & Tools
-Spring Boot | Spring Data JPA | Git | GitHub | MySQL | WordPress | VS Code
+Spring Boot | Spring Data JPA | Git | GitHub | MySQL | VS Code
 
 ### Concepts
 OOP | DSA | REST APIs | Database Design | Problem Solving
@@ -31,6 +31,11 @@ OOP | DSA | REST APIs | Database Design | Problem Solving
 
 ### Featured Projects
 Currently evaluating and refining ideas for my Final Year Project to ensure it addresses a meaningful real-world problem. Project repositories will be published here as development progresses.
+
+### Current Learning 
+* Cybersecurity
+* Data Structures & Algorithms
+* System Design
 
 ### Connect With Me
 Email: umar.draz9214@gmail.com
