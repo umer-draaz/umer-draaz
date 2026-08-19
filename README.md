@@ -28,6 +28,7 @@ OOP | DSA | REST APIs | Database Design | Problem Solving
 
 ### Goals
 
+
 . Build production-quality software
 . Contribute to open-source projects
 . Continuously improve software engineering skills
