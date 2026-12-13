@@ -37,7 +37,7 @@ OOP | DSA | REST APIs | Database Design | Problem Solving
 ---
 
 ### Featured Projects
-Currently evaluating and refining ideas for my Final Year Project to ensure it addresses a meaningful real-world problem. Project repositories will be published here as development progresses.
+**FYP:** MeritSphere is a web application that helps students in Pakistan check their eligibility, find out the marks they still need, and estimate their admission chances, even before their final results are announced. It recommends suitable universities and programs based on each student's marks, preferences and past merit trends.
 
 ---
 
